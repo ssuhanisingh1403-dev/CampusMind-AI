@@ -1,0 +1,10 @@
+Question,AI Answer,Source Pages,Response Time (seconds),Memory Usage (MB),Correctness,Hallucination
+Explain curve fitting using the method of least squares.,"Curve fitting using the method of least squares involves finding the best-fitting line or curve that describes a set of data points. The goal is to minimize the sum of the squared differences between the observed values and the values predicted by the model. This process helps in predicting future outcomes based on historical data.
+
+Here's a step-by-step explanation:
+
+1. **Data Collection**: Gather a dataset with one or more variables (independent variable) and their corresponding dependent variable(s).
+
+2. **Choose an Estimator**: Select an appropriate function to describe the relationship between the independent and dependent variables. Common choices include linear regression, polynomial regression, exponential regression, etc.
+
+3. **Formulate the Model**: Write down the mathematical expression of the chosen function. For","[46, 115, 286]",45.37,2432.17,To evaluate,To evaluate

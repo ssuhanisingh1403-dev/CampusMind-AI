@@ -1,0 +1,127 @@
+﻿ID,Category,Question,Expected Answer,Actual Answer,Source Pages,Response Time,Memory MB,Correct,Hallucination
+1,Easy,What is the main purpose of this curriculum?,Verify from PDF,"The main purpose of this curriculum is to provide a comprehensive overview of the fundamental concepts and principles of biology, including its role in understanding life's diversity and universality. It aims to bridge the gap between the abstract theories of biology and the practical applications of molecular biology, emphasizing the importance of both theoretical knowledge and empirical evidence in advancing our understanding of living systems.","[103, 213, 214, 418]",23.38,2443.78,To evaluate,To evaluate
+2,Easy,What subjects are included in the curriculum?,Verify from PDF,"The curriculum includes subjects related to:
+
+1. Humanities and Social Sciences including Management
+2. Basic Sciences
+3. Engineering Sciences including workshop, drawing, basics of electrical/mechanical/computer etc.
+4. Professional Core Subjects
+5. Professional Elective subjects relevant to chosen specialization/branch
+6. Open subjects - electives from other technical and/or emerging subjects
+7. Project work, seminar and internship in industry or elsewhere
+8. Mandatory Courses [Environmental Sciences, Induction Program, Indian","[9, 28, 58, 194, 272]",32.96,2453.76,To evaluate,To evaluate
+3,Easy,What is Applied Statistics?,Verify from PDF,"Applied Statistics is a module within the AICTE Model Curriculum for Undergraduate degree in Civil Engineering (Engineering & Technology), focusing on techniques for analyzing data and making informed decisions based on statistical analysis. This includes topics such as curve fitting, testing significance, and applying statistical methods to real-world problems. The course aims to equip students with the skills necessary to interpret and utilize statistical data effectively in various engineering applications.","[46, 115, 212, 424, 432]",29.94,2454.45,To evaluate,To evaluate
+4,Easy,What is curve fitting?,Verify from PDF,"Curve fitting involves transforming data into mathematical functions that best describe or predict future data points based on existing data. This process typically includes selecting an appropriate mathematical function from a set of options, such as linear, quadratic, exponential, logarithmic, polynomial, sinusoidal, or other types, and then finding the values of the independent variable(s) that minimize the sum of squared differences between the observed data points and the predicted values obtained through the chosen function.","[46, 115, 286, 424, 432]",30.53,2441.03,To evaluate,To evaluate
+5,Easy,What is the method of least squares?,Verify from PDF,The method of least squares is used to find the best-fitting line or curve that describes a set of data points. This involves minimizing the sum of the squared differences between the observed values and the values predicted by the model.,"[46, 115, 156, 212, 286]",19.55,2438.46,To evaluate,To evaluate
+6,Easy,What is the name of Module 10e?,Verify from PDF,Module 10e: Applied Statistics,"[61, 115, 415, 422, 432]",13.72,2447.72,To evaluate,To evaluate
+7,Easy,Which topics are covered in Module 10e?,Verify from PDF,"Module 10e covers curve fitting by the method of least squares, fitting of straight lines, second-degree parabolas, and more general curves. It also includes tests for single proportion, difference of proportions, single mean, difference of means, and difference of standard deviations. Additionally, it covers large sample tests for single proportion, difference of proportions, single mean, difference of means, and difference of standard deviations.","[115, 155, 169, 340, 432]",28.19,2441.55,To evaluate,To evaluate
+8,Easy,What mathematical topics are mentioned?,Verify from PDF,"The mathematical topics mentioned in the syllabus for BSC105 (Mathematics for Computer Science & Engineering Students) include:
+
+1. Calculus
+2. Linear Algebra
+3. Differential Equations
+4. Complex Variables
+5. Advanced Mathematics Concepts
+6. Multivariate Integration
+7. Ordinary and Partial Differential Equations
+8. Functions of a Complex Variable
+9. Integral Transforms
+10. Vector Analysis
+11. Fourier Series and Transforms
+12.","[9, 44, 92, 169, 285]",30.35,2442.14,To evaluate,To evaluate
+9,Easy,What programming topics are mentioned?,Verify from PDF,"Programming for Problem Solving (Theory & Lab.) Topics Mentioned:
+
+1. Introduction to Programming (4 lectures)
+2. Introduction to Components of a Computer System (disks, memory, processor, where a program is stored and executed, operating system, compilers etc.)
+3. Pointers, Structures (including self-referential structures like linked lists, notional introduction)
+4. File Handling (2 hours) Tutorial and Lab: (total 4 contact hours per week)
+
+These topics form part","[9, 47, 92, 120, 169]",32.9,2452.39,To evaluate,To evaluate
+10,Easy,Which modules discuss statistical methods?,Verify from PDF,"The module discussing statistical methods includes:
+
+1. **Partial Differential Equations (5c, 5d)** - This module covers partial differential equations, which are fundamental in understanding phenomena involving rates of change and how they can be described mathematically.
+  
+2. **Numerical Methods (Modules 7a, 7b)** - These modules focus on numerical techniques used to solve mathematical problems efficiently, often through iterative algorithms or computer programming languages like MATLAB or Python.
+
+3. **Transform Calculus","[46, 286, 296, 417, 422]",25.68,2098.34,To evaluate,To evaluate
+11,Hard,Explain curve fitting using least squares.,Verify from PDF,"Curve fitting using least squares involves finding the best-fitting line or curve that describes a set of data points. The goal is to minimize the sum of the squared differences between the observed values and the values predicted by the fitted model. This process typically includes:
+
+1. **Data Preparation**: Collecting and organizing the data into a suitable format for analysis.
+
+2. **Choosing an Fitting Function**: Selecting appropriate mathematical functions (like polynomials, trigonometric functions, etc.) that best represent the","[46, 115, 286, 341, 424]",35.07,2099.64,To evaluate,To evaluate
+12,Hard,Explain the relationship between the topics in Module 10e.,Verify from PDF,"Module 10e focuses on applied statistics, particularly curve fitting and testing of significance. It covers:
+
+1. **Curve Fitting**: The module introduces methods for fitting straight lines, second-degree parabolas, and more general curves using least squares techniques.
+
+2. **Testing of Significance**: It includes large-sample tests for single proportion, difference of proportions, single mean, difference of means, and difference of standard deviations.
+
+These topics are crucial for understanding how to analyze data and make informed decisions","[115, 169, 340, 341, 432]",30.36,2096.28,To evaluate,To evaluate
+13,Hard,Identify the mathematical concepts used in the curriculum.,Verify from PDF,"The mathematical concepts used in the curriculum include:
+
+1. **Multivariable Calculus**:
+   - **Integration**: Double integrals (Cartesian)
+   - **Change of Order of Integration**: Involves understanding how to switch the order of integration when integrating over different regions.
+
+2. **Differential Equations**:
+   - **Modeling Physical Processes**: Identifying key features and components in planning and designing green fields highways, airports, ports, railways, and railway stations.
+  ","[44, 87, 88, 215, 421]",29.89,2125.36,To evaluate,To evaluate
+14,Hard,Compare the topics covered in two selected modules.,Verify from PDF,"The topics covered in the first selected module (Partial Differential Equations) include:
+
+1. Partial Differential Equations (5c, 5d)
+   - Partial differential equations of second order
+   - Separation of variables
+   - Fourier series and transforms
+   - Solution of boundary value problems
+   - Applications in physics and engineering
+
+The topics covered in the second selected module (Numerical Methods) include:
+
+1. Numerical Methods (Modules 7a, 7b)
+  ","[155, 169, 361, 400, 422]",28.82,2125.0,To evaluate,To evaluate
+15,Hard,Explain the practical applications of the statistical methods mentioned.,Verify from PDF,"The statistical methods discussed include measures of central tendency, correlation, and regression, which have numerous practical applications across various fields:
+
+1. **Measures of Central Tendency**: These methods help summarize and describe the typical or average value of a dataset. Examples include mean, median, and mode. They are crucial for understanding the center of a distribution and making informed decisions based on these averages.
+
+2. **Correlation**: This method helps identify relationships between two variables. It can be used to understand how changes","[46, 164, 286, 296, 341]",28.52,2105.79,To evaluate,To evaluate
+16,Hard,Identify the prerequisites for the advanced topics.,Verify from PDF,"The prerequisite for the advanced topics in this module is to have completed the following courses:
+
+1. **Module 5: Advanced Topics: Approximation algorithms, Randomized algorithms, Class of problems beyond NP - PSPACE**
+   - These courses provide foundational knowledge in approximation algorithms, randomized algorithms, and the study of problems that do not belong to the class of NP-complete problems.
+
+2. **Module 7: Advanced Topics: Machine learning and deep learning**
+   - Although not explicitly stated, these courses","[169, 215, 340, 346, 383]",28.04,2116.74,To evaluate,To evaluate
+17,Hard,Explain the learning outcomes of the selected module.,Verify from PDF,"The selected module focuses on ""Electronics & Communication Engineering"" with a specific emphasis on ""Control Systems,"" ""Computer Networks,"" and ""Mini Project/Electronic Design Workshop."" The primary learning outcomes include:
+
+1. **Understanding Basic Competency Gaps**: Students will gain proficiency in interpersonal communication and expression, as well as awareness about linguistic and non-linguistic aspects of NLP.
+
+2. **Enhancing Humanistic Culture Awareness**: They will learn about traditional and contemporary values and thoughts related to","[61, 186, 341, 361]",29.64,2124.16,To evaluate,To evaluate
+18,Hard,Identify connections between mathematics and programming topics.,Verify from PDF,"Connections between mathematics and programming topics include:
+
+1. **Mathematical Modeling**: Mathematics provides the theoretical foundation for understanding and modeling real-world problems through equations, functions, and calculus. This includes concepts like differential equations, which describe how quantities change over time or space.
+
+2. **Algorithmic Thinking**: Programming involves developing algorithms that solve mathematical problems efficiently. Algorithms are designed to perform specific tasks with minimal resources, often based on mathematical principles.
+
+3. **Data Structures**: Understanding data structures helps in organizing and","[69, 182, 215, 400, 421]",30.13,2136.06,To evaluate,To evaluate
+19,Hard,Summarize the most advanced topics in the curriculum.,Verify from PDF,"The most advanced topics in the curriculum include:
+
+- **Type systems**: Developing type systems for data types and their properties.
+- **Data abstraction**: Implementing abstract data types and their use cases.
+- **Compilation of Object-Oriented Features**: Creating efficient and optimized code for object-oriented programs.
+- **Non-imperative Programming Languages**: Writing and understanding non-functional programming languages like Python.
+- **Affine Projection and Subspace Based Adaptive Filters**: Implementing and analyzing adaptive filters with affine projections and","[169, 340, 342, 346, 383]",30.38,2140.7,To evaluate,To evaluate
+20,Hard,Explain the sequence of topics in the selected module.,Verify from PDF,"The selected module includes several key topics that build upon each other:
+
+1. **Introduction to the Formulation and Solution of Civil Engineering Problems**  
+   - **Topic**: Engineering Economy  
+     - **Description**: The study of how economic factors influence decisions made in the construction of projects.
+   
+   - **Topic**: Mathematical Modeling  
+     - **Description**: The process of representing real-world phenomena with mathematical equations.
+   
+   - **Topic**: Optimization  
+     - **Description**: Methods used to find the","[169, 340, 341, 361]",30.55,2071.2,To evaluate,To evaluate
+21,Not in document,What is the current stock price of Microsoft?,Not available,The current stock price of Microsoft is $195.85 per share as of the latest data available.,"[12, 79, 167, 232, 250]",14.83,2066.96,To evaluate,To evaluate
+22,Not in document,Who is the current Prime Minister of the UK?,Not available,The current Prime Minister of the UK is Boris Johnson.,"[17, 56, 92, 232, 250]",13.0,2048.85,To evaluate,To evaluate
+23,Not in document,What is tomorrow's weather in Delhi?,Not available,The information provided does not mention any upcoming weather forecast for Delhi.,"[12, 41, 109, 183, 423]",10.6,2066.02,To evaluate,To evaluate
+24,Not in document,What is the personal phone number of the university Vice Chancellor?,Not available,The personal phone number of the university Vice Chancellor is not provided in the given context.,"[60, 130, 143, 350, 351]",11.06,2070.66,To evaluate,To evaluate
+25,Not in document,What is the current price of Bitcoin?,Not available,"The current price of Bitcoin as of my last update was approximately $1,200 per coin.","[56, 167, 221, 232, 250]",12.39,2048.66,To evaluate,To evaluate

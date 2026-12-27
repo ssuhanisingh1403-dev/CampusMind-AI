@@ -1,0 +1,7 @@
+
+Metric,Baseline TF-IDF,Improved Retrieval
+Retrieval Method,Top 3 TF-IDF chunks,Top 5 TF-IDF chunks
+Accuracy,To measure,To measure
+Average Response Time,To measure,To measure
+Memory Usage,To measure,To measure
+Hallucination Rate,To measure,To measure

@@ -1,0 +1,102 @@
+﻿ID,Category,Question,Expected Answer,Actual Answer,Source Pages,Response Time,Memory MB,Correct,Hallucination
+1,Easy,What is the main purpose of this curriculum?,Verify from PDF,"The main purpose of this curriculum is to provide a comprehensive understanding of the molecular basis of coding and decoding genetic information, as well as the molecular basis of information transfer, with a focus on the universality and degeneracy of genetic codes.","[103, 214]",15.77,2453.99,To evaluate,To evaluate
+2,Easy,What subjects are included in the curriculum?,Verify from PDF,"The curriculum includes subjects related to engineering sciences, professional core subjects, open subjects, project work, seminars, internships, mandatory courses, and virtual laboratories.","[9, 58, 194]",11.6,2455.38,To evaluate,To evaluate
+3,Easy,What is Applied Statistics?,Verify from PDF,"Applied Statistics is a module within the AICTE Model Curriculum for Undergraduate degree in Civil Engineering (Engineering & Technology). It covers topics such as curve fitting by the method of least squares, fitting of straight lines, second-degree parabolas, and more general curves. Additionally, it includes tests for single mean, difference of means, correlation coefficients, and tests for ratios involving multinomial distributions, Poisson approximations to the binomial distribution, infinite sequences of Bernoulli trials, sums of independent","[115, 212, 432]",19.13,2438.71,To evaluate,To evaluate
+4,Easy,What is curve fitting?,Verify from PDF,"Curve fitting involves transforming data into mathematical functions that best describe or predict future observations. This process typically includes selecting an appropriate mathematical model from a set of options based on the characteristics of the data, such as linearity, smoothness, and curvature. The goal is to find a function that minimizes the sum of squared differences between observed values and predicted values. This technique is widely used in various fields including physics, economics, biology, and engineering to model complex systems and relationships.","[46, 115, 286]",18.86,2438.43,To evaluate,To evaluate
+5,Easy,What is the method of least squares?,Verify from PDF,The method of least squares is used to find the best-fitting line or curve that minimizes the sum of the squared differences between observed values and predicted values. This technique helps in estimating unknown parameters in mathematical models where data points are scattered randomly across a plane.,"[156, 212, 286]",11.03,2438.17,To evaluate,To evaluate
+6,Easy,What is the name of Module 10e?,Verify from PDF,Module 10e: Applied Statistics,"[115, 422, 432]",6.19,2438.85,To evaluate,To evaluate
+7,Easy,Which topics are covered in Module 10e?,Verify from PDF,"Module 10e covers applied statistics including curve fitting by the method of least squares, fitting of straight lines, second-degree parabolas, and more general curves. It also includes tests for single mean, difference of means, and correlation coefficients, along with tests for ratios of means and correlations.","[115, 155, 432]",15.11,2453.96,To evaluate,To evaluate
+8,Easy,What mathematical topics are mentioned?,Verify from PDF,"The mathematical topics mentioned in the syllabus for BSC105 (Mathematics for Computer Science & Engineering Students) include:
+
+1. **Calculus**: 
+   - **Topics Covered**:
+     - **Functions of Several Variables**: Limits, Continuity, Partial Derivatives, Multiple Integrals.
+     - **Multivariable Calculus**: Gradient, Divergence, Curl, Vector Fields, Line Integrals, Surface Integrals.
+     - **Vector Analysis**: Dot Product, Cross","[44, 92, 169]",18.22,2448.01,To evaluate,To evaluate
+9,Easy,What programming topics are mentioned?,Verify from PDF,Programming for Problem Solving (Theory & Lab.) is mentioned in the syllabus for both first-year undergraduate degrees in Engineering & Technology.,"[47, 120, 169]",7.63,2447.97,To evaluate,To evaluate
+10,Easy,Which modules discuss statistical methods?,Verify from PDF,"The module that discusses statistical methods is Module 10c. This includes topics such as measures of central tendency, correlation, and regression, which are fundamental concepts in statistics.","[46, 296, 422]",6.97,2440.57,To evaluate,To evaluate
+11,Hard,Explain curve fitting using least squares.,Verify from PDF,Curve fitting using least squares involves finding the best-fitting line or surface that approximates data points. The goal is to minimize the sum of squared differences between the observed values and those predicted by the fitted model. This process helps in understanding the underlying relationship between variables and making predictions based on the data.,"[46, 286, 341]",12.89,2438.2,To evaluate,To evaluate
+12,Hard,Explain the relationship between the topics in Module 10e.,Verify from PDF,"Module 10e focuses on applied statistics, which involves developing statistical models and analyzing data to make decisions or draw conclusions. The topics covered include:
+
+1. **Curve Fitting**: This involves fitting mathematical functions to data points to understand patterns and relationships within the data.
+
+2. **Test of Significance**: This deals with determining whether observed differences between groups are statistically significant, often used in hypothesis testing.
+
+3. **Large Sample Tests**: These tests are used to evaluate the reliability of results from small","[115, 341, 432]",18.59,2437.83,To evaluate,To evaluate
+13,Hard,Identify the mathematical concepts used in the curriculum.,Verify from PDF,"The mathematical concepts used in the curriculum include:
+
+1. **Calculus**: 
+   - **Sustainable Transport System for a City**: This involves understanding how to plan and design green fields highways, airports, ports, railways, and other infrastructure components with consideration for cost-effectiveness.
+   - **Repairs & Rehabilitation of Structures**: This concept focuses on identifying and listing the historical details of major rehabilitation projects and describing interesting features of these structures.
+
+2. **Differential Equations**:
+   -","[44, 88, 215]",17.54,2438.39,To evaluate,To evaluate
+14,Hard,Compare the topics covered in two selected modules.,Verify from PDF,"The topics covered in Modules 7a and 7b are:
+
+Module 7a covers:
+- Partial Differential Equations (PDEs)
+- Numerical Methods
+
+Module 7b covers:
+- Partial Differential Equations (PDEs)
+- Numerical Methods
+
+These two modules provide foundational knowledge in PDEs and numerical methods, which are crucial for understanding more advanced topics in engineering and science.","[155, 361, 422]",16.06,2448.39,To evaluate,To evaluate
+15,Hard,Explain the practical applications of the statistical methods mentioned.,Verify from PDF,"Statistical methods have numerous practical applications across various fields:
+
+1. **Healthcare**: In healthcare, statistical methods help in analyzing medical data to diagnose diseases, predict patient outcomes, and optimize treatment plans. This includes using regression analysis to understand relationships between different health metrics.
+
+2. **Finance**: Financial analysts use statistical techniques to assess market trends, evaluate investment risks, and make informed decisions about stock prices, credit ratings, and other financial indicators.
+
+3. **Economics**: Economists apply statistical models to","[46, 296, 341]",16.31,2440.87,To evaluate,To evaluate
+16,Hard,Identify the prerequisites for the advanced topics.,Verify from PDF,"The prerequisite for the advanced topics includes:
+
+- Understanding of computational complexity theory
+- Familiarity with algorithmic techniques such as reduction and reductionist analysis
+- Knowledge of thermodynamics and its applications in biological systems
+- Basic understanding of microorganisms and their classification
+- Proficiency in bioinformatics and molecular biology concepts
+- Basic knowledge of compiler design and object-oriented programming languages
+- Basic understanding of type systems and data abstraction
+- Basic familiarity with compilation technologies and non-imperative programming languages","[215, 340, 346]",16.06,2440.37,To evaluate,To evaluate
+17,Hard,Explain the learning outcomes of the selected module.,Verify from PDF,"The selected module covers several key topics related to algorithm design and analysis:
+
+1. Greedy Paradigm: The module introduces the greedy algorithm as a fundamental approach in solving optimization problems. It explains how greedy algorithms can lead to optimal solutions in many scenarios.
+
+2. Divide-and-Conquer Paradigm: This topic focuses on understanding divide-and-conquer strategies used in complex problems. It discusses how these techniques break down large problems into smaller subproblems that can be solved recursively.
+
+3. Dynamic Programming: The module","[186, 341, 361]",16.84,2444.65,To evaluate,To evaluate
+18,Hard,Identify connections between mathematics and programming topics.,Verify from PDF,"Connections between mathematics and programming topics include:
+
+1. **Mathematical Foundations**: Understanding mathematical concepts such as algebra, calculus, and linear algebra forms the foundation for many programming languages and algorithms.
+
+2. **Data Structures and Algorithms**: Knowledge of data structures like arrays, linked lists, trees, and graphs is crucial for efficient problem-solving in both programming and mathematics.
+
+3. **Programming Languages**: Familiarity with various programming languages allows developers to write code that can be executed on different platforms and hardware configurations","[182, 215, 400]",17.07,2439.04,To evaluate,To evaluate
+19,Hard,Summarize the most advanced topics in the curriculum.,Verify from PDF,"The most advanced topics in the curriculum include:
+
+- **Type Systems**: Developing type systems for object-oriented features and non-imperative programming languages.
+- **Data Abstraction**: Implementing data abstractions such as subtyping and polymorphism.
+- **Compilation**: Developing compilers that can translate source code into machine code or other target formats.
+- **RLS Lattice Filters**: Implementing RLS lattice filters with support for adaptive filtering.
+- **RLS Transversal Adaptive Filters**: Designing adaptive","[340, 346, 383]",17.73,2442.75,To evaluate,To evaluate
+20,Hard,Explain the sequence of topics in the selected module.,Verify from PDF,"The selected module includes the following sequences of topics:
+
+1. Greedy Paradigm
+   - Introduction to the concept of greedy algorithms
+   - Applications of greedy algorithms in various fields
+
+2. Divide-and-Conquer Paradigm
+   - Overview of divide-and-conquer algorithms
+   - Examples of divide-and-conquer algorithms used in real-world scenarios
+
+3. Dynamic Programming
+   - Definition and basic concepts of dynamic programming
+   - Applications of dynamic programming in solving complex problems
+
+4. Graph","[169, 341, 361]",18.98,2443.0,To evaluate,To evaluate
+21,Not in document,What is the current stock price of Microsoft?,Not available,The given text does not provide any information about the current stock price of Microsoft.,"[12, 167, 250]",4.82,2432.62,To evaluate,To evaluate
+22,Not in document,Who is the current Prime Minister of the UK?,Not available,The current Prime Minister of the UK is Boris Johnson.,"[92, 232, 250]",5.7,2443.99,To evaluate,To evaluate
+23,Not in document,What is tomorrow's weather in Delhi?,Not available,The given context does not provide any information about tomorrow's weather in Delhi.,"[12, 109, 183]",5.84,2438.45,To evaluate,To evaluate
+24,Not in document,What is the personal phone number of the university Vice Chancellor?,Not available,The provided text does not contain any information about the personal phone number of the university vice chancellor.,"[130, 143, 350]",6.92,2437.1,To evaluate,To evaluate
+25,Not in document,What is the current price of Bitcoin?,Not available,"The current price of Bitcoin as of my last update was approximately $1,200 per coin.","[167, 232, 250]",9.88,2435.65,To evaluate,To evaluate
